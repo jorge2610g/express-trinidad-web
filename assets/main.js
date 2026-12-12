@@ -104,29 +104,20 @@ const serviceData = {
   moto: {
     icon: '🏍️',
     kicker: 'LA OPCIÓN MÁS ÁGIL',
-    title: 'Express Moto',
+    title: 'Moto Express',
     description: 'Ideal para moverte rápidamente por Trinidad y encontrar conductores cercanos.',
     price: 'Desde Bs 5',
     availability: 'Según conductores cercanos',
     action: 'Quiero conducir en moto',
   },
-  auto: {
-    icon: '🚗',
-    kicker: 'MÁS ESPACIO Y COMODIDAD',
-    title: 'Express Auto',
-    description: 'Una alternativa cómoda para viajes diarios, grupos pequeños o cuando necesitas más espacio.',
-    price: 'Precio negociable',
-    availability: 'Según autos conectados',
-    action: 'Quiero conducir mi auto',
-  },
-  mujer: {
-    icon: '👩‍✈️',
-    kicker: 'SEGURIDAD Y TRANQUILIDAD',
-    title: 'Express Mujeres',
-    description: 'Una pasajera podrá solicitar una conductora mujer verificada cuando esta modalidad esté disponible.',
-    price: 'Visible antes de aceptar',
-    availability: 'Según conductoras cercanas',
-    action: 'Quiero registrarme como conductora',
+  plus: {
+    icon: '☂️',
+    kicker: 'CON SOMBRILLA',
+    title: 'Moto Plus',
+    description: 'El viaje en moto con sombrilla, para ir protegido del sol y de la lluvia.',
+    price: 'Visible antes de pedir',
+    availability: 'De 6:00 a 18:00',
+    action: 'Quiero conducir en Moto Plus',
   },
 };
 
